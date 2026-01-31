@@ -1,0 +1,1 @@
+To have all permess on your server by default write in the server console and write "/perms <your id> 3". If you don't know your ID go on your game click play and in the server list at the top you will see your ID
