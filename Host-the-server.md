@@ -13,5 +13,5 @@ To host a server is very simple
 3) Open the folder with CMD and write "python server.py"
 4) A console will appear
 5) Write "/stop"
-6) Open the config.json and in host insert the host ip (for local test the ip is localhost), and in port insert the server port and save the file
+6) Open the config.json and in host insert the ip (for local test the ip is localhost, for real hosting is 0.0.0.0), and in port insert the server port and save the file
 7) Open the folder with CMD again and write "python server.py"
